@@ -2,6 +2,11 @@
 
 A reproducible Python analysis of serial dependence and variance-ratio behavior in a Tashkent stock-index dataset.
 
+## Research Question
+
+Do daily log returns of the Uzbekistan Stock Exchange price index behave like a random walk, or do they show serial dependence that would signal weak-form inefficiency?
+
+
 ## Methods
 
 - Calculate daily log returns from validated, chronologically sorted index levels.
