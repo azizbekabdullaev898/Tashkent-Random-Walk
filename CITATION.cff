@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file and cite the underlying methodological papers."
+title: "Is the Tashkent Stock Market a Random Walk?"
+type: software
+authors:
+  - family-names: "Abdullaev"
+    given-names: "Azizbek"
+version: 1.0.0
